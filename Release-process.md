@@ -18,7 +18,7 @@ If your release is ready for consideration, you can now publish it.
 git flow release publish x.x.x
 ```
 
-Upon publish (and every subsequent push), CircleCI will build, test, and publish the package to npm with an `rc` tag. During this process, CircleCI will update the version in your `package.json` file. **You will need to pull your release after every publish and push.**
+Upon publish (and every subsequent push), CircleCI will build, test, and publish the package to npm with an `rc` tag. During this process, CircleCI will update the version in your `package.json` file. **You will need to pull your branch after every publish and push.**
 
 ## Finishing a release
 
