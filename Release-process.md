@@ -26,7 +26,7 @@ When you are ready, submit a pull request with a review request for [Levi](https
 
 ```
 git add .
-git commit -m "Updated package.json to version x.x.x [skip cli]"
+git commit -m "Updated package.json to version x.x.x [skip ci]"
 git push
 git flow release finish -p x.x.x
 git push origin --tags
