@@ -1,0 +1,1 @@
+This wiki outlines the differences in creating releases for the Rivet Collapsible add-on.
